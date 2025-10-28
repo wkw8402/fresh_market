@@ -1,9 +1,9 @@
-# Next.js Grocery store: Project-based learning
+# Next.js-based Grocery Store Web Applicaiton
 
 ![Thumbnail of Next.js Project Page](/fresh/public/thumbnail.png)
 
 ## Project Overview
-This project is dedicated to learning the basics of React and Next.js through the creation of a grocery store webpage. It's an ideal resource for those beginning their journey in web development with React and Next.js.
+This project is dedicated to learning the basic fundamentals of React and Next and applying them to a grocery store webpage implementation. It's an ideal resource for those beginning their journey in web development with React and Next JS frameworks.
 
 ### Features
 
